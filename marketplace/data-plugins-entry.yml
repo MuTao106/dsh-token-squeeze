@@ -1,15 +1,10 @@
-# Marketplace submission entry.
-#
-# This is the whole submission to https://github.com/awesome-dsh-plugin/awesome-dsh-plugin:
-# one YAML file per plugin, added under `data/plugins/<owner>__<repo>.yml`.
-# Replace <owner> with your GitHub user or organisation, then rename this file to
-# `data/plugins/<owner>__dsh-token-squeeze.yml` in your fork of that repository.
-#
-# Do not add comments to the file you actually commit — everything in the YAML is
-# data, and a copied comment becomes part of your entry.
+# Template: replace <owner> with your GitHub user or organisation, rename to
+# data/plugins/<owner>__dsh-token-squeeze.yml in a fork of awesome-dsh-plugin,
+# and delete these four comment lines before committing (the generator rejects
+# nothing over comments, but they would become part of your entry's body).
 url: https://github.com/<owner>/dsh-token-squeeze
 name: <owner>/dsh-token-squeeze
 category: tools
 description:
   en: Squeezes every tool result before the model reads it, stripping terminal noise, folding JSON and console tables into compact records, capping oversized output with an on-disk spill and collapsing repeated results.
-  zh: 在模型读到之前压缩每条工具结果：去除终端噪声、把 JSON 与控制台表格折成紧凑记录、超大输出按上限截断并把原文落盘、重复结果折叠成一行指针。
+  zh: '在模型读到之前压缩每条工具结果：去除终端噪声、把 JSON 与控制台表格折成紧凑记录、超大输出按上限截断并把原文落盘、重复结果折叠成一行指针。'

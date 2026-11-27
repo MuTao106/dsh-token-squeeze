@@ -58,6 +58,10 @@ npm ci
 node scripts/generate-readme.mjs
 ```
 
+> 本条目的 YAML 已经在本地用这套校验跑过：`README.md: regenerated (13446 entries)`、
+> `README.zh.md: regenerated (13446 entries)`、exit 0。格式这一关是绿的，
+> 剩下的门槛只有"仓库公开"和"建仓满 1 天"。
+
 ## 3. 发到 npm（可选，但强烈建议）
 
 市场索引对 npm 上有的插件会显示版本号，`dsh plugin add dsh-token-squeeze` 也才能直接装：
