@@ -43,8 +43,11 @@ test('denoise applies all three lossless rules', () => {
   assert.equal(out, 'head\n\nline one\n[… previous line repeated 3 more times]\n')
 })
 
-test('estimateTokens uses four characters per token', () => {
+test('estimateTokens uses four characters per token, one per CJK character', () => {
+  assert.equal(estimateTokens(''), 0)
   assert.equal(estimateTokens('12345678'), 2)
+  assert.equal(estimateTokens('建模思路'), 4)
+  assert.equal(estimateTokens('建模 ok'), 3)
 })
 
 test('tableRows parses aligned columns and rejects ragged input', () => {

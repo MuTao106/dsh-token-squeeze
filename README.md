@@ -93,7 +93,8 @@ lines in front of the model.
 
 No model calls, no network, no timers. The pass is pure string work plus, only
 when a lossy rewrite actually applies, one `writeFile` of the original. The
-estimate shown in notices is `ceil(chars / 4)`.
+estimate in notices counts CJK characters as one token and everything else at
+four characters per token.
 
 ## Development
 

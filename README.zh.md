@@ -74,7 +74,8 @@ dsh plugin add E:\path\to\dsh-token-squeeze
 
 ## 成本
 
-不调模型、不联网、不起定时器。整个流程是纯字符串运算；只有在有损改写真正生效时才多一次 `writeFile` 保存原文。提示里的 token 估算为 `ceil(chars / 4)`。
+不调模型、不联网、不起定时器。整个流程是纯字符串运算；只有在有损改写真正生效时才多一次
+`writeFile` 保存原文。提示里的 token 估算把中日韩字符按 1 个 token 计，其余按 4 字符 1 token。
 
 ## 开发
 
