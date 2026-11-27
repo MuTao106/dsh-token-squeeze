@@ -1,0 +1,26 @@
+# dsh-token-squeeze bundle patch.
+#
+# Mounts one plugin row into the profile roster. Every key this package owns is
+# restated here so a later profile layer can override a single value by id
+# `token-squeeze` without losing the rest.
+- insert:
+    - id: token-squeeze
+      name: dsh-token-squeeze
+      config:
+        enabled: true
+        denoise: true
+        reshape: true
+        budget: true
+        budgetChars: 16000
+        errorBudgetChars: 12000
+        minSavingChars: 800
+        minChars: 200
+        skipTools: ["write", "edit"]
+        dedupe: true
+        dedupeTtlMs: 600000
+        dedupeMinChars: 400
+        spill: true
+        spillDir: ""
+        spillMaxBytes: 4000000
+        notice: true
+        verbose: false
