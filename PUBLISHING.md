@@ -92,9 +92,6 @@ dsh plugin add E:\建模思路\dsh-token-squeeze
 
 ## 5. 与 dsh-plugin-save-token 的关系
 
-本 profile 里同时装着 `dsh-plugin-save-token` 2.4.1，两者都做空行/重复行折叠和跨轮去重，
-同一条结果会被改写两次、提示行翻倍。只留一个即可 —— 想用本插件就停用 save-token：
-
-```powershell
-dsh plugin disable dsh-plugin-save-token
-```
+本 profile 里原本同时装着 `dsh-plugin-save-token` 2.4.1，两者都做空行/重复行折叠和跨轮去重，
+同一条结果会被改写两次、提示行翻倍。**已按你的选择停用 save-token**（patch 行 `id: save-token`
++ `disabled: true`，热生效，无需重启）；想换回去就把它重新启用、再停用本插件。
