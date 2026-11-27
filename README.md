@@ -25,7 +25,14 @@ Two invariants hold on every call:
 
 ## Install
 
-From a bundle (recommended):
+From GitHub — clone, then point `dsh` at the checkout:
+
+```bash
+git clone https://github.com/MuTao106/dsh-token-squeeze.git
+dsh plugin add ./dsh-token-squeeze
+```
+
+From a local bundle (recommended if you already have the directory):
 
 ```bash
 dsh plugin add E:\path\to\dsh-token-squeeze

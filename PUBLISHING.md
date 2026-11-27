@@ -20,7 +20,7 @@ CI 从 `data/plugins/*.yml` 生成 README 和
 
 ```powershell
 cd E:\建模思路\dsh-token-squeeze
-git remote add origin https://github.com/<owner>/dsh-token-squeeze.git
+git remote add origin https://github.com/MuTao106/dsh-token-squeeze.git
 git push -u origin main
 ```
 
@@ -30,11 +30,11 @@ git push -u origin main
 
 Fork `awesome-dsh-plugin/awesome-dsh-plugin`，然后在 fork 里新增**一个文件**：
 
-`data/plugins/<owner>__dsh-token-squeeze.yml`
+`data/plugins/MuTao106__dsh-token-squeeze.yml`
 
 ```yaml
-url: https://github.com/<owner>/dsh-token-squeeze
-name: <owner>/dsh-token-squeeze
+url: https://github.com/MuTao106/dsh-token-squeeze
+name: MuTao106/dsh-token-squeeze
 category: tools
 description:
   en: Squeezes every tool result before the model reads it, stripping terminal noise, folding JSON and console tables into compact records, capping oversized output with an on-disk spill and collapsing repeated results.
@@ -45,7 +45,7 @@ description:
 
 规则要点：
 
-- 文件名必须与 `url` 推出的 slug 一致（`owner__repo.yml`）。
+- 文件名必须与 `url` 推出的 slug 一致（`MuTao106__repo.yml`）。
 - `category` 只能取这些值之一：`agi ui usage theme model identity session memory tools wsl browser vision voice docs skill workflow git notify dev security remote market fun`。
 - `description.en` 必填、单行、以句号结尾；`description.zh` 可以不写，维护者会补。
 - 描述里出现 `: `（冒号+空格）时整行要加引号。

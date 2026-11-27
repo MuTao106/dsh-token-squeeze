@@ -1,9 +1,5 @@
-# Template: replace <owner> with your GitHub user or organisation, rename to
-# data/plugins/<owner>__dsh-token-squeeze.yml in a fork of awesome-dsh-plugin,
-# and delete these four comment lines before committing (the generator rejects
-# nothing over comments, but they would become part of your entry's body).
-url: https://github.com/<owner>/dsh-token-squeeze
-name: <owner>/dsh-token-squeeze
+url: https://github.com/MuTao106/dsh-token-squeeze
+name: MuTao106/dsh-token-squeeze
 category: tools
 description:
   en: Squeezes every tool result before the model reads it, stripping terminal noise, folding JSON and console tables into compact records, capping oversized output with an on-disk spill and collapsing repeated results.

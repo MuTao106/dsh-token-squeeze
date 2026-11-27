@@ -1,6 +1,6 @@
 {
   "name": "dsh-token-squeeze",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Lossless-first tool-output compression for DeepSeek Harness: strips terminal noise, reshapes JSON/tables into compact records, caps oversized results with a disk spill, and deduplicates repeated results across a session.",
   "keywords": [
     "dsh",
@@ -26,9 +26,7 @@
     "README.zh.md",
     "LICENSE"
   ],
-  "engines": {
-    "node": ">=22"
-  },
+  "engines": { "node": ">=22", "dsh": ">=0.2.0" },
   "scripts": {
     "test": "node --test"
   },

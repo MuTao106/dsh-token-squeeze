@@ -20,7 +20,14 @@
 
 ## 安装
 
-组合包方式（推荐）：
+从 GitHub 装（先 clone，再把目录交给 `dsh`）：
+
+```bash
+git clone https://github.com/MuTao106/dsh-token-squeeze.git
+dsh plugin add ./dsh-token-squeeze
+```
+
+本地既有目录时（推荐）：
 
 ```bash
 dsh plugin add E:\path\to\dsh-token-squeeze
